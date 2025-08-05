@@ -1,0 +1,36 @@
+# Build folders
+build/
+build-*/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Qt Creator
+*.pro.user*
+*.qmake.stash
+*.autosave
+
+# Misc
+*.exe
+*.dll
+*.so
+*.app
+*.DS_Store
+*.log
+*.obj
+*.o
+*.pch
+*.user
+*.suo
+*.ncb
+*.pyc
+*.class
+.idea/
+.vscode/
+
+# Backup files
+*~
+*.bak
